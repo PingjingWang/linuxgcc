@@ -1,3 +1,4 @@
+version 0.0.1
 #1.当前仓库初始化为git仓库
 
 git init
@@ -27,3 +28,16 @@ git add .（可选文件）
 ##3.2提交给git版本
 
 git commit -m "first commit: 初始化笔记仓库"
+
+#version 0.0.2
+#4.搭建仓库结构
+-	搭建基本项目目录和结构，在根目录中编辑CMake.txt文件初始化及包含子目录
+-	子目录-app/studylog 下CMake.txt则添加main.cpp即可，下一步则是验证编译能否成功即运行main.cpp
+
+-	在仓库根目录执行这些命令：
+```bash
+	
+cmake -S . -B build
+cmake --build build
+./build/app/studylog/studylog
+```

@@ -1,0 +1,26 @@
+site_name: linuxgcc 学习仓库
+site_description: Linux shell + C++ 学习项目
+nav:
+  - 首页: index.md
+  - 阶段 1 - 环境与仓库骨架: phase-1-environment.md
+  - 阶段 2 - C++ 基础与 CLI: phase-2-cpp-basics.md
+  - 阶段 3 - Shell 自动化: phase-3-shell-automation.md
+  - 阶段 4 - 博客化整理与回顾: phase-4-review-and-publish.md
+  - 路线图: roadmap.md
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+    - content.action.view
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - tables
+  - fenced_code
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
