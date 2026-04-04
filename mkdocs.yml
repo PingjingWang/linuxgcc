@@ -2,6 +2,9 @@ site_name: linuxgcc 学习仓库
 site_description: Linux shell + C++ 学习项目
 nav:
   - 首页: index.md
+  - 文章:
+      - posts/index.md
+  - Claude Tutorial: Claude Tutorial.md
   - 阶段 1 - 环境与仓库骨架: phase-1-environment.md
   - 阶段 2 - C++ 基础与 CLI: phase-2-cpp-basics.md
   - 阶段 3 - Shell 自动化: phase-3-shell-automation.md

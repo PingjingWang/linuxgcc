@@ -12,8 +12,12 @@ linuxgcc/
 ├── scripts/  # Shell 脚本
 ├── docs/     # 阶段文档和站点内容
 ├── notes/    # 零散笔记
+├── demo/     # 单元测试
+├── data/     # studylog todo 等本地数据（可选）
 └── logs/     # 学习日志
 ```
+
+长文草稿见导航 **文章**（`docs/posts/`，由 `studylog blog new` 生成）；短记录可用 `studylog log add` 写入 `logs/studylog-cli.md`。
 
 ## 学习流程
 
